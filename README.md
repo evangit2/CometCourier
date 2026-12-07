@@ -7,13 +7,11 @@ An original arcade game for **TempleOS 5.03**, written in HolyC. Switch between 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![QEMU](https://img.shields.io/badge/tested-QEMU-lightgrey)
 
-![Comet Courier gameplay screenshot](demo/Screenshot.png)
-
 ## Demo video
 
 19 seconds of actual TempleOS VM gameplay, from the title screen to a 9/9 finish:
 
-![](https://github.com/user-attachments/assets/ff0215de-2726-48d6-a67f-5874e5d47147)
+https://github.com/user-attachments/assets/ff0215de-2726-48d6-a67f-5874e5d47147
 
 > Playable embed hosted in [#1](https://github.com/evangit2/CometCourier/issues/1). Backup copy: [`demo/gameplay.mp4`](demo/gameplay.mp4).
 
@@ -22,7 +20,6 @@ An original arcade game for **TempleOS 5.03**, written in HolyC. Switch between 
 - `CometCourier.HC` — complete game source: drawing, input, collision, scoring, and replay logic. No external sprites or game libraries.
 - `tools/boot.py` — Python 3 helper that builds a disposable live CD and can launch it in QEMU.
 - `demo/gameplay.mp4` — VM capture, title screen to route complete.
-- `demo/Screenshot.png` — a frame from the recording.
 
 ## How it plays
 
