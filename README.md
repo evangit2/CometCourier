@@ -13,9 +13,9 @@ An original arcade game for **TempleOS 5.03**, written in HolyC. Switch between 
 
 19 seconds of actual TempleOS VM gameplay, from the title screen to a 9/9 finish:
 
-![Comet Courier gameplay video](demo/gameplay.mp4)
+![](https://github.com/user-attachments/assets/ff0215de-2726-48d6-a67f-5874e5d47147)
 
-> GitHub shows mp4 attachments in READMEs as playable video. If it doesn't autoplay here, open [`demo/gameplay.mp4`](demo/gameplay.mp4).
+> Playable embed hosted in [#1](https://github.com/evangit2/CometCourier/issues/1). Backup copy: [`demo/gameplay.mp4`](demo/gameplay.mp4).
 
 ## What's here
 
